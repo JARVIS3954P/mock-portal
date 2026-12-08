@@ -1,4 +1,4 @@
-﻿pipeline {
+pipeline {
   agent any
   environment {
     DEPLOY_HOST = 'host.docker.internal'
