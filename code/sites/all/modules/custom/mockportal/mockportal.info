@@ -1,0 +1,4 @@
+﻿name = Mock Portal
+description = Health endpoint used to check the server before and after upgrades.
+core = 7.x
+package = Custom
